@@ -1,19 +1,21 @@
 # Welcome to the Morning-Dash wiki!
 Morning Dash is your day at a glance. See local weather, your commute, and calendar events all in one place.
 
-Background and Overview
+## Background and Overview
 Every morning many of us check the same things: the weather, the commute to work, and important calendar events. Why go to 3 places instead of 1.
+
 Morning Dash is an app that lets you quickly glance at these things to get an overview of your day.
 Functionality and MVP
-User Authentication:
-User can sign up, sign in, and sign out
-User can save personal settings for each other MVP.
-Timeline:
-Displays a certain slice of your day, keeping track of current time.
-Travel:
-Use Google Directions/MTA APIs to set routes for commutes
-Set specific routes for every morning.
-Weather:
+
+## User Authentication:
+ - User can sign up, sign in, and sign out
+ - User can save personal settings for each other MVP.
+ - Timeline:
+     - Displays a certain slice of your day, keeping track of current time.
+ - Travel:
+     - Use Google Directions/MTA APIs to set routes for commutes
+     - Set specific routes for every morning.
+ - Weather:
 Use DarkSky API to obtain weather
 Display local weather in 3 hour increments
 Calendar:
