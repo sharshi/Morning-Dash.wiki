@@ -1,3 +1,7 @@
+* Shersheial Borisute
+* Raz Efron
+* Albert Lee
+* Neev Granite 
 ## 24th
 * Shersheial: Investigate MTA/Google Directions API
 * Raz: Investigate Google Calendar Api, setup user auth backend
