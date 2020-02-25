@@ -2,9 +2,6 @@
  - User can sign up, sign in, and sign out
  - User can save personal settings for each other MVP.
 
-## Timeline:
- - Displays a certain slice of your day, keeping track of current time.
-
 ## Travel:
  - Use Google Directions/MTA APIs to set routes for commutes
  - Set specific routes for every morning.
