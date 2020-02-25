@@ -14,12 +14,12 @@
   },
   session: {
     isAuthenticated: false,
-    user: {}
-  },
-  errors: {
-    session: {
+    user: {
       userId: 1
     }
+  },
+  errors: {
+    session: []
   }
 }
 ```
