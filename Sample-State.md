@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     user: {},
@@ -13,4 +14,4 @@
     session: []
   }
 }
-
+```
