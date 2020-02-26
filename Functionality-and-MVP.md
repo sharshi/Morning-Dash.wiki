@@ -2,9 +2,15 @@
  - User can sign up, sign in, and sign out
  - User can save personal settings for each other MVP.
 
-## Travel:
- - Use Google Directions/MTA APIs to set routes for commutes
- - Set specific routes for every morning.
+## User onboarding (first login) settings (from home screen)
+ - user logs in with google + link their google calendar
+ - onboarding allows them to set up their home and work location
+ - set up their daily commute (home, work, work-arrival, work-leave)
+
+## Transit:
+ - Use Google Directions API to set routes for commutes
+ - Bonus: Set preferred routes/method of travel for every commute
+ - Indicate if will rain during commute
 
 ## Weather:
  - Use DarkSky API to obtain weather
